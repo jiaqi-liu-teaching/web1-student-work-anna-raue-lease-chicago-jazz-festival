@@ -809,6 +809,7 @@ header:has(+ .artist-lineup), .faq-page header,
     .hero-about-img, .history-images { order: 1; }
     .hero-text h1, .about-text h1, .history-text h1, .artist-page-title,
     .faq-page h1, .featured-artists-title h1 {
+        text-align: left;
         font-size: clamp(26px, 7.6vw, 38px);
         line-height: 1.12;
     }
